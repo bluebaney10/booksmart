@@ -4,7 +4,13 @@
       "Bash(cd D:/works/booksmart && npm install @clerk/nextjs)",
       "Bash(cd D:/works/booksmart && npm run build 2>&1 | tail -30)",
       "Bash(cd D:/works/booksmart && npm run build 2>&1 | tail -40)",
-      "Bash(cd D:/works/booksmart && npm run build 2>&1)"
+      "Bash(cd D:/works/booksmart && npm run build 2>&1)",
+      "Bash(npx shadcn@latest add form 2>&1)",
+      "Bash(npx shadcn@latest add form --yes 2>&1)",
+      "Bash(npx shadcn@latest add form -y 2>&1)",
+      "Bash(npx --yes shadcn@latest add form --overwrite 2>&1)",
+      "Bash(npm ls:*)",
+      "Bash(npm install:*)"
     ]
   }
 }
